@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.shoppingcart">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_cart"
+        android:label="Shopping Cart"
+        android:roundIcon="@drawable/ic_cart"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ShoppingCart">
+        
+        <!-- Empty Cart Activity (Main Entry Point) -->
+        <activity
+            android:name=".EmptyCartActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Product Details Activity -->
+        <activity
+            android:name=".ProductDetailsActivity"
+            android:exported="false" />
+        
+        <!-- My Cart Activity -->
+        <activity
+            android:name=".MyCartActivity"
+            android:exported="false" />
+        
+        <!-- Payment Success Activity -->
+        <activity
+            android:name=".PaymentSuccessActivity"
+            android:exported="false" />
+        
+    </application>
+
+</manifest>
+
